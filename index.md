@@ -13,6 +13,9 @@ The extension does not use analytics, tracking tools, or third-party services.
 **storage**  
 Used only for saving user preferences locally.
 
+**Host** 
+limited to AI platforms (ChatGPT, Claude, Gemini, Grok)
+
 ## Contact
 
 If you have any questions, contact: garudkarshubham2989@gmail.com
